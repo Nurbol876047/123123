@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>OSI: 7 уровней</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero__content">
+        <h1>Модель OSI: 7 уровней</h1>
+        <p>
+          Нажмите на уровень, чтобы увидеть краткое объяснение и пример. Каждый
+          блок — это слой, через который проходит информация в сети.
+        </p>
+        <button class="fullscreen-btn" type="button" aria-pressed="false">
+          На весь экран
+        </button>
+        <a class="presentation-btn" href="presentation.html">
+          Презентация: L2 vs L3
+        </a>
+      </div>
+    </header>
+
+    <main class="layers" aria-label="Слои модели OSI">
+      <section class="layer layer--application" data-layer="application">
+        <button class="layer__button" type="button" aria-expanded="true">
+          <span class="layer__title">Прикладной уровень</span>
+          <span class="layer__subtitle">Интерфейсы и сервисы для пользователя</span>
+        </button>
+        <div class="layer__content is-open">
+          <div class="layer__media">
+            <img src="assets/layer-application.svg" alt="Иконка прикладного уровня" />
+          </div>
+          <div class="layer__text">
+            <p>
+              Прикладной уровень — это верхний уровень, обеспечивающий
+              взаимодействие пользовательских приложений с сетью. Проще говоря,
+              здесь происходит доступ к почте, веб-страницам, файлам и другим
+              сервисам.
+            </p>
+            <p>
+              Он предоставляет интерфейсы и протоколы, позволяя приложениям
+              общаться через сеть. Примеры: HTTP/HTTPS, SMTP, FTP, DNS.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="layer layer--presentation" data-layer="presentation">
+        <button class="layer__button" type="button" aria-expanded="false">
+          <span class="layer__title">Уровень представления</span>
+          <span class="layer__subtitle">Форматы, шифрование, сжатие</span>
+        </button>
+        <div class="layer__content">
+          <div class="layer__media">
+            <img
+              src="assets/layer-presentation.svg"
+              alt="Иконка уровня представления"
+            />
+          </div>
+          <div class="layer__text">
+            <p>
+              Уровень представления — это «переводчик» для данных. Он работает с
+              формой и синтаксисом информации, обеспечивая её корректное
+              интерпретирование на принимающей стороне.
+            </p>
+            <p>
+              Здесь происходят кодировка, сжатие и шифрование данных.
+              Примеры: TLS/SSL, JPEG, MP3, JSON.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="layer layer--session" data-layer="session">
+        <button class="layer__button" type="button" aria-expanded="false">
+          <span class="layer__title">Сеансовый уровень</span>
+          <span class="layer__subtitle">Диалог и контроль соединения</span>
+        </button>
+        <div class="layer__content">
+          <div class="layer__media">
+            <img src="assets/layer-session.svg" alt="Иконка сеансового уровня" />
+          </div>
+          <div class="layer__text">
+            <p>
+              Сеансовый уровень — 5-й уровень модели OSI. Он отвечает за
+              поддержание сеанса связи, позволяя приложениям взаимодействовать
+              между собой длительное время.
+            </p>
+            <p>
+              Он управляет началом, продолжением и завершением логического
+              соединения. Примеры: RPC, NetBIOS, SIP.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="layer layer--transport" data-layer="transport">
+        <button class="layer__button" type="button" aria-expanded="false">
+          <span class="layer__title">Транспортный уровень</span>
+          <span class="layer__subtitle">Доставка данных и надежность</span>
+        </button>
+        <div class="layer__content">
+          <div class="layer__media">
+            <img src="assets/layer-transport.svg" alt="Иконка транспортного уровня" />
+          </div>
+          <div class="layer__text">
+            <p>
+              Делит данные на сегменты, следит за порядком, повторяет потерянные
+              пакеты и контролирует скорость передачи.
+            </p>
+            <p>
+              Примеры: TCP и UDP. Стриминг часто использует UDP, а сайты — TCP.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="layer layer--network" data-layer="network">
+        <button class="layer__button" type="button" aria-expanded="false">
+          <span class="layer__title">Сетевой уровень</span>
+          <span class="layer__subtitle">Маршрутизация между сетями</span>
+        </button>
+        <div class="layer__content">
+          <div class="layer__media">
+            <img src="assets/layer-network.svg" alt="Иконка сетевого уровня" />
+          </div>
+          <div class="layer__text">
+            <p>
+              Сетевой уровень отвечает за маршрутизацию данных в сети. Он
+              определяет оптимальный путь для передачи данных между различными
+              сетями и устройствами.
+            </p>
+            <p>
+              Примеры: IP, ICMP и маршрутизаторы. Благодаря этому слою пакеты
+              находят путь через интернет.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="layer layer--datalink" data-layer="datalink">
+        <button class="layer__button" type="button" aria-expanded="false">
+          <span class="layer__title">Канальный уровень</span>
+          <span class="layer__subtitle">Кадры и MAC-адреса</span>
+        </button>
+        <div class="layer__content">
+          <div class="layer__media">
+            <img src="assets/layer-datalink.svg" alt="Иконка канального уровня" />
+          </div>
+          <div class="layer__text">
+            <p>
+              Канальный уровень отвечает за надёжную передачу данных между
+              непосредственно соединёнными узлами сети. Он формирует кадры,
+              использует MAC-адреса и обнаруживает ошибки.
+            </p>
+            <p>
+              Примеры: Ethernet и Wi‑Fi (802.11). Коммутатор работает на этом уровне.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="layer layer--physical" data-layer="physical">
+        <button class="layer__button" type="button" aria-expanded="false">
+          <span class="layer__title">Физический уровень</span>
+          <span class="layer__subtitle">Сигналы и среда передачи</span>
+        </button>
+        <div class="layer__content">
+          <div class="layer__media">
+            <img src="assets/layer-physical.svg" alt="Иконка физического уровня" />
+          </div>
+          <div class="layer__text">
+            <p>
+              Самый нижний слой: электрические, оптические или радиосигналы,
+              кабели, разъемы и стандарты передачи.
+            </p>
+            <p>
+              Примеры: витая пара, оптоволокно, радиоканал. Реальная «физика»
+              сети начинается здесь.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Учебная страница по модели OSI. Нажмите на уровень для просмотра.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+

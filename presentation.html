@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Network Devices: L2 vs L3</title>
+    <link rel="stylesheet" href="presentation.css" />
+  </head>
+  <body>
+    <header class="deck-header">
+      <div>
+        <h1>Network Devices of L2 and L3</h1>
+        <p>Features and fundamental differences (6 slides)</p>
+      </div>
+      <a class="back-link" href="index.html">Back to OSI page</a>
+    </header>
+
+    <nav class="deck-nav" aria-label="Slide navigation">
+      <button class="nav-btn" type="button" data-action="prev">Prev</button>
+      <div class="nav-dots">
+        <a href="#slide-1">1</a>
+        <a href="#slide-2">2</a>
+        <a href="#slide-3">3</a>
+        <a href="#slide-4">4</a>
+        <a href="#slide-5">5</a>
+        <a href="#slide-6">6</a>
+      </div>
+      <button class="nav-btn" type="button" data-action="next">Next</button>
+    </nav>
+
+    <main class="deck">
+      <section id="slide-1" class="slide slide--intro">
+        <div class="slide__content">
+          <div>
+            <h2>Slide 1 — What L2 &amp; L3 mean</h2>
+            <p>
+              L2 works inside one local network (same LAN). It forwards frames
+              using MAC addresses. L3 connects different networks using IP
+              addresses.
+            </p>
+            <div class="pill-row">
+              <span>Layer 2 = Data Link</span>
+              <span>Layer 3 = Network</span>
+            </div>
+          </div>
+          <div class="visual">
+            <svg viewBox="0 0 320 200" role="img" aria-label="L2 and L3 overview">
+              <rect x="20" y="30" width="120" height="120" rx="14" fill="#9ef0c0" />
+              <rect x="180" y="30" width="120" height="120" rx="14" fill="#a0c5ff" />
+              <text x="80" y="92" text-anchor="middle" font-size="28" fill="#0b3d20">L2</text>
+              <text x="240" y="92" text-anchor="middle" font-size="28" fill="#18386b">L3</text>
+              <path d="M140 90h40" stroke="#333" stroke-width="4" stroke-linecap="round" />
+              <path d="M168 84l12 6-12 6" fill="#333" />
+              <text x="80" y="130" text-anchor="middle" font-size="14" fill="#0b3d20">MAC</text>
+              <text x="240" y="130" text-anchor="middle" font-size="14" fill="#18386b">IP</text>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <section id="slide-2" class="slide">
+        <div class="slide__content">
+          <div>
+            <h2>Slide 2 — L2 devices</h2>
+            <p>
+              Typical L2 devices are switches and bridges. They learn MAC
+              addresses and forward frames only to the right port.
+            </p>
+            <div class="list-grid">
+              <div class="mini-card">
+                <strong>Switch</strong>
+                <span>MAC table</span>
+              </div>
+              <div class="mini-card">
+                <strong>Bridge</strong>
+                <span>Segment LANs</span>
+              </div>
+              <div class="mini-card">
+                <strong>Access Point</strong>
+                <span>Wi‑Fi L2</span>
+              </div>
+            </div>
+          </div>
+          <div class="visual">
+            <svg viewBox="0 0 320 200" role="img" aria-label="Switch forwarding frames">
+              <rect x="40" y="60" width="240" height="80" rx="16" fill="#2f9e5f" />
+              <rect x="70" y="80" width="40" height="40" rx="6" fill="#ffffff" />
+              <rect x="140" y="80" width="40" height="40" rx="6" fill="#ffffff" />
+              <rect x="210" y="80" width="40" height="40" rx="6" fill="#ffffff" />
+              <path d="M60 40h-30" stroke="#444" stroke-width="4" stroke-linecap="round" />
+              <path d="M300 40h-30" stroke="#444" stroke-width="4" stroke-linecap="round" />
+              <circle cx="26" cy="40" r="12" fill="#f4a261" />
+              <circle cx="304" cy="40" r="12" fill="#f4a261" />
+              <text x="160" y="110" text-anchor="middle" font-size="16" fill="#ffffff">SWITCH</text>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <section id="slide-3" class="slide">
+        <div class="slide__content">
+          <div>
+            <h2>Slide 3 — L3 devices</h2>
+            <p>
+              L3 devices are routers and multilayer switches. They forward
+              packets using IP, choose routes, and separate broadcast domains.
+            </p>
+            <div class="list-grid">
+              <div class="mini-card">
+                <strong>Router</strong>
+                <span>Routing table</span>
+              </div>
+              <div class="mini-card">
+                <strong>L3 Switch</strong>
+                <span>LAN + routing</span>
+              </div>
+              <div class="mini-card">
+                <strong>Firewall</strong>
+                <span>Policy + IP</span>
+              </div>
+            </div>
+          </div>
+          <div class="visual">
+            <svg viewBox="0 0 320 200" role="img" aria-label="Router connecting networks">
+              <circle cx="160" cy="100" r="50" fill="#2b6dd8" />
+              <text x="160" y="108" text-anchor="middle" font-size="16" fill="#ffffff">ROUTER</text>
+              <circle cx="60" cy="50" r="16" fill="#f4a261" />
+              <circle cx="260" cy="50" r="16" fill="#f4a261" />
+              <circle cx="60" cy="150" r="16" fill="#f4a261" />
+              <circle cx="260" cy="150" r="16" fill="#f4a261" />
+              <path d="M95 65l40 25" stroke="#2b6dd8" stroke-width="4" stroke-linecap="round" />
+              <path d="M225 65l-40 25" stroke="#2b6dd8" stroke-width="4" stroke-linecap="round" />
+              <path d="M95 135l40-25" stroke="#2b6dd8" stroke-width="4" stroke-linecap="round" />
+              <path d="M225 135l-40-25" stroke="#2b6dd8" stroke-width="4" stroke-linecap="round" />
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <section id="slide-4" class="slide">
+        <div class="slide__content">
+          <div>
+            <h2>Slide 4 — Fundamental differences</h2>
+            <p>
+              L2: MAC-based switching inside one network. L3: IP-based routing
+              between networks. L3 devices can make path decisions and block
+              broadcasts between subnets.
+            </p>
+            <div class="compare-grid">
+              <div>
+                <h3>L2</h3>
+                <ul>
+                  <li>MAC addresses</li>
+                  <li>One LAN</li>
+                  <li>Frames</li>
+                </ul>
+              </div>
+              <div>
+                <h3>L3</h3>
+                <ul>
+                  <li>IP addresses</li>
+                  <li>Many networks</li>
+                  <li>Packets</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="visual">
+            <svg viewBox="0 0 320 200" role="img" aria-label="L2 vs L3 comparison">
+              <rect x="20" y="40" width="130" height="120" rx="14" fill="#9ef0c0" />
+              <rect x="170" y="40" width="130" height="120" rx="14" fill="#a0c5ff" />
+              <text x="85" y="78" text-anchor="middle" font-size="16" fill="#0b3d20">L2</text>
+              <text x="235" y="78" text-anchor="middle" font-size="16" fill="#18386b">L3</text>
+              <text x="85" y="110" text-anchor="middle" font-size="12" fill="#0b3d20">MAC</text>
+              <text x="235" y="110" text-anchor="middle" font-size="12" fill="#18386b">IP</text>
+              <text x="85" y="134" text-anchor="middle" font-size="12" fill="#0b3d20">LAN</text>
+              <text x="235" y="134" text-anchor="middle" font-size="12" fill="#18386b">WAN</text>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <section id="slide-5" class="slide">
+        <div class="slide__content">
+          <div>
+            <h2>Slide 5 — Home examples</h2>
+            <p>
+              At home, your Wi‑Fi router includes a switch (L2) and a router
+              (L3). The switch connects devices inside the house. The router
+              connects your home to the internet.
+            </p>
+            <div class="list-grid">
+              <div class="mini-card">
+                <strong>TV &amp; Laptop</strong>
+                <span>Same Wi‑Fi (L2)</span>
+              </div>
+              <div class="mini-card">
+                <strong>Router</strong>
+                <span>Home to ISP (L3)</span>
+              </div>
+              <div class="mini-card">
+                <strong>Phone</strong>
+                <span>LAN to WAN</span>
+              </div>
+            </div>
+          </div>
+          <div class="visual">
+            <svg viewBox="0 0 320 200" role="img" aria-label="Home network example">
+              <rect x="30" y="120" width="70" height="40" rx="8" fill="#9ef0c0" />
+              <rect x="110" y="120" width="70" height="40" rx="8" fill="#9ef0c0" />
+              <rect x="200" y="120" width="70" height="40" rx="8" fill="#9ef0c0" />
+              <rect x="120" y="50" width="80" height="40" rx="10" fill="#2b6dd8" />
+              <text x="160" y="76" text-anchor="middle" font-size="12" fill="#ffffff">ROUTER</text>
+              <path d="M65 120V90h95" stroke="#444" stroke-width="3" />
+              <path d="M145 120V90" stroke="#444" stroke-width="3" />
+              <path d="M235 120V90h-75" stroke="#444" stroke-width="3" />
+              <path d="M160 50V20" stroke="#444" stroke-width="3" />
+              <circle cx="160" cy="14" r="10" fill="#f4a261" />
+              <text x="160" y="12" text-anchor="middle" font-size="10" fill="#ffffff">ISP</text>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <section id="slide-6" class="slide slide--summary">
+        <div class="slide__content">
+          <div>
+            <h2>Slide 6 — Quick summary</h2>
+            <p>
+              L2 moves frames inside one local network. L3 routes packets between
+              networks. Together they build the path from your device to the
+              internet.
+            </p>
+            <div class="pill-row">
+              <span>Switch = L2</span>
+              <span>Router = L3</span>
+              <span>MAC vs IP</span>
+            </div>
+          </div>
+          <div class="visual">
+            <svg viewBox="0 0 320 200" role="img" aria-label="Summary network path">
+              <circle cx="60" cy="100" r="20" fill="#9ef0c0" />
+              <circle cx="160" cy="100" r="28" fill="#2b6dd8" />
+              <circle cx="260" cy="100" r="20" fill="#a0c5ff" />
+              <text x="60" y="105" text-anchor="middle" font-size="10" fill="#0b3d20">LAN</text>
+              <text x="160" y="105" text-anchor="middle" font-size="10" fill="#ffffff">ROUTER</text>
+              <text x="260" y="105" text-anchor="middle" font-size="10" fill="#18386b">WAN</text>
+              <path d="M80 100h52" stroke="#333" stroke-width="4" stroke-linecap="round" />
+              <path d="M188 100h52" stroke="#333" stroke-width="4" stroke-linecap="round" />
+            </svg>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="presentation.js"></script>
+  </body>
+</html>
+
